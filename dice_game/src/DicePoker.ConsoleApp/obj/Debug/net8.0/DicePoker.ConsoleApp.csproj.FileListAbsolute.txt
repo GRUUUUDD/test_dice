@@ -1,0 +1,36 @@
+/Users/alisaligay/Desktop/рэу/5-6 семестр/трспк/dice_game/src/DicePoker.ConsoleApp/bin/Debug/net8.0/DicePoker.ConsoleApp
+/Users/alisaligay/Desktop/рэу/5-6 семестр/трспк/dice_game/src/DicePoker.ConsoleApp/bin/Debug/net8.0/DicePoker.ConsoleApp.deps.json
+/Users/alisaligay/Desktop/рэу/5-6 семестр/трспк/dice_game/src/DicePoker.ConsoleApp/bin/Debug/net8.0/DicePoker.ConsoleApp.runtimeconfig.json
+/Users/alisaligay/Desktop/рэу/5-6 семестр/трспк/dice_game/src/DicePoker.ConsoleApp/bin/Debug/net8.0/DicePoker.ConsoleApp.dll
+/Users/alisaligay/Desktop/рэу/5-6 семестр/трспк/dice_game/src/DicePoker.ConsoleApp/bin/Debug/net8.0/DicePoker.ConsoleApp.pdb
+/Users/alisaligay/Desktop/рэу/5-6 семестр/трспк/dice_game/src/DicePoker.ConsoleApp/bin/Debug/net8.0/DicePoker.Core.dll
+/Users/alisaligay/Desktop/рэу/5-6 семестр/трспк/dice_game/src/DicePoker.ConsoleApp/bin/Debug/net8.0/DicePoker.Core.pdb
+/Users/alisaligay/Desktop/рэу/5-6 семестр/трспк/dice_game/src/DicePoker.ConsoleApp/obj/Debug/net8.0/DicePoker.ConsoleApp.csproj.AssemblyReference.cache
+/Users/alisaligay/Desktop/рэу/5-6 семестр/трспк/dice_game/src/DicePoker.ConsoleApp/obj/Debug/net8.0/DicePoker.ConsoleApp.GeneratedMSBuildEditorConfig.editorconfig
+/Users/alisaligay/Desktop/рэу/5-6 семестр/трспк/dice_game/src/DicePoker.ConsoleApp/obj/Debug/net8.0/DicePoker.ConsoleApp.AssemblyInfoInputs.cache
+/Users/alisaligay/Desktop/рэу/5-6 семестр/трспк/dice_game/src/DicePoker.ConsoleApp/obj/Debug/net8.0/DicePoker.ConsoleApp.AssemblyInfo.cs
+/Users/alisaligay/Desktop/рэу/5-6 семестр/трспк/dice_game/src/DicePoker.ConsoleApp/obj/Debug/net8.0/DicePoker.ConsoleApp.csproj.CoreCompileInputs.cache
+/Users/alisaligay/Desktop/рэу/5-6 семестр/трспк/dice_game/src/DicePoker.ConsoleApp/obj/Debug/net8.0/DicePoke.9340B98F.Up2Date
+/Users/alisaligay/Desktop/рэу/5-6 семестр/трспк/dice_game/src/DicePoker.ConsoleApp/obj/Debug/net8.0/DicePoker.ConsoleApp.dll
+/Users/alisaligay/Desktop/рэу/5-6 семестр/трспк/dice_game/src/DicePoker.ConsoleApp/obj/Debug/net8.0/refint/DicePoker.ConsoleApp.dll
+/Users/alisaligay/Desktop/рэу/5-6 семестр/трспк/dice_game/src/DicePoker.ConsoleApp/obj/Debug/net8.0/DicePoker.ConsoleApp.pdb
+/Users/alisaligay/Desktop/рэу/5-6 семестр/трспк/dice_game/src/DicePoker.ConsoleApp/obj/Debug/net8.0/DicePoker.ConsoleApp.genruntimeconfig.cache
+/Users/alisaligay/Desktop/рэу/5-6 семестр/трспк/dice_game/src/DicePoker.ConsoleApp/obj/Debug/net8.0/ref/DicePoker.ConsoleApp.dll
+C:\Users\evsyu\RiderProjects\dice\dice_game\src\DicePoker.ConsoleApp\bin\Debug\net8.0\DicePoker.ConsoleApp.exe
+C:\Users\evsyu\RiderProjects\dice\dice_game\src\DicePoker.ConsoleApp\bin\Debug\net8.0\DicePoker.ConsoleApp.deps.json
+C:\Users\evsyu\RiderProjects\dice\dice_game\src\DicePoker.ConsoleApp\bin\Debug\net8.0\DicePoker.ConsoleApp.runtimeconfig.json
+C:\Users\evsyu\RiderProjects\dice\dice_game\src\DicePoker.ConsoleApp\bin\Debug\net8.0\DicePoker.ConsoleApp.dll
+C:\Users\evsyu\RiderProjects\dice\dice_game\src\DicePoker.ConsoleApp\bin\Debug\net8.0\DicePoker.ConsoleApp.pdb
+C:\Users\evsyu\RiderProjects\dice\dice_game\src\DicePoker.ConsoleApp\bin\Debug\net8.0\DicePoker.Core.dll
+C:\Users\evsyu\RiderProjects\dice\dice_game\src\DicePoker.ConsoleApp\bin\Debug\net8.0\DicePoker.Core.pdb
+C:\Users\evsyu\RiderProjects\dice\dice_game\src\DicePoker.ConsoleApp\obj\Debug\net8.0\DicePoker.ConsoleApp.csproj.AssemblyReference.cache
+C:\Users\evsyu\RiderProjects\dice\dice_game\src\DicePoker.ConsoleApp\obj\Debug\net8.0\DicePoker.ConsoleApp.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\evsyu\RiderProjects\dice\dice_game\src\DicePoker.ConsoleApp\obj\Debug\net8.0\DicePoker.ConsoleApp.AssemblyInfoInputs.cache
+C:\Users\evsyu\RiderProjects\dice\dice_game\src\DicePoker.ConsoleApp\obj\Debug\net8.0\DicePoker.ConsoleApp.AssemblyInfo.cs
+C:\Users\evsyu\RiderProjects\dice\dice_game\src\DicePoker.ConsoleApp\obj\Debug\net8.0\DicePoker.ConsoleApp.csproj.CoreCompileInputs.cache
+C:\Users\evsyu\RiderProjects\dice\dice_game\src\DicePoker.ConsoleApp\obj\Debug\net8.0\DicePoke.9340B98F.Up2Date
+C:\Users\evsyu\RiderProjects\dice\dice_game\src\DicePoker.ConsoleApp\obj\Debug\net8.0\DicePoker.ConsoleApp.dll
+C:\Users\evsyu\RiderProjects\dice\dice_game\src\DicePoker.ConsoleApp\obj\Debug\net8.0\refint\DicePoker.ConsoleApp.dll
+C:\Users\evsyu\RiderProjects\dice\dice_game\src\DicePoker.ConsoleApp\obj\Debug\net8.0\DicePoker.ConsoleApp.pdb
+C:\Users\evsyu\RiderProjects\dice\dice_game\src\DicePoker.ConsoleApp\obj\Debug\net8.0\DicePoker.ConsoleApp.genruntimeconfig.cache
+C:\Users\evsyu\RiderProjects\dice\dice_game\src\DicePoker.ConsoleApp\obj\Debug\net8.0\ref\DicePoker.ConsoleApp.dll

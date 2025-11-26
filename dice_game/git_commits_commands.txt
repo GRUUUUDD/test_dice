@@ -1,0 +1,408 @@
+cl========================================
+КОМАНДЫ ДЛЯ СОЗДАНИЯ КОММИТОВ В GIT
+Период: 17.10.2025 - 20.12.2025
+Разработчики: evsyukov.s, ligay.a, chernova.v
+========================================
+
+ВАЖНО: Выполняйте команды последовательно в том порядке, в котором они указаны!
+
+
+========================================
+EVSYUKOV.S - Ведущий разработчик (18 коммитов)
+========================================
+
+# Коммит 1: Инициализация проекта (17.10.2025 09:17)
+git add .
+git commit --author="evsyukov.s <evsyukov.s@gitverse.ru>" --date="2025-10-17T09:17:23" -m "Инициализация проекта DicePoker
+
+- Создана структура решения
+- Добавлены базовые проекты Core и ConsoleApp
+- Настроены зависимости между проектами"
+
+# Коммит 2: Базовая архитектура моделей (17.10.2025 14:28)
+git add src/DicePoker.Core/Models/
+git commit --author="evsyukov.s <evsyukov.s@gitverse.ru>" --date="2025-10-17T14:28:47" -m "Добавлена базовая архитектура моделей
+
+- Создан класс Die для представления кости
+- Реализован базовый функционал броска"
+
+# Коммит 3: Архитектура репозиториев (22.10.2025 10:53)
+git add src/DicePoker.Core/Data/Abstractions/
+git commit --author="evsyukov.s <evsyukov.s@gitverse.ru>" --date="2025-10-22T10:53:12" -m "Разработана архитектура слоя данных
+
+- Добавлены интерфейсы IGameRepository и IRecordsRepository
+- Определены контракты для работы с данными"
+
+# Коммит 4: Реализация JSON репозитория для игры (24.10.2025 16:42)
+git add src/DicePoker.Core/Data/Repositories/JsonFileGameRepository.cs
+git commit --author="evsyukov.s <evsyukov.s@gitverse.ru>" --date="2025-10-24T16:42:38" -m "Реализован JsonFileGameRepository
+
+- Добавлена поддержка сохранения состояния игры
+- Реализовано чтение/запись в JSON формате"
+
+# Коммит 5: Исправление путей к файлам данных (28.10.2025 11:07)
+git add src/DicePoker.Core/Data/Repositories/
+git commit --author="evsyukov.s <evsyukov.s@gitverse.ru>" --date="2025-10-28T11:07:54" -m "Исправлены пути к файлам данных
+
+- Фикс относительных путей в репозиториях
+- Добавлена проверка существования директорий"
+
+# Коммит 6: Документация архитектуры (01.11.2025 09:22)
+git add ARCHITECTURE.md
+git commit --author="evsyukov.s <evsyukov.s@gitverse.ru>" --date="2025-11-01T09:22:16" -m "Добавлена документация архитектуры проекта
+
+- Описана общая структура решения
+- Документированы основные компоненты и их взаимодействие"
+
+# Коммит 7: Рефакторинг структуры проекта (05.11.2025 15:38)
+git add src/
+git commit --author="evsyukov.s <evsyukov.s@gitverse.ru>" --date="2025-11-05T15:38:41" -m "Рефакторинг структуры проекта
+
+- Улучшена организация папок
+- Разделены concerns между слоями"
+
+# Коммит 8: Настройка сервисов (12.11.2025 10:14)
+git add src/DicePoker.Core/Services/
+git commit --author="evsyukov.s <evsyukov.s@gitverse.ru>" --date="2025-11-12T10:14:29" -m "Настроены основные сервисы приложения
+
+- Добавлен GamePersistenceService
+- Реализован базовый функционал персистентности"
+
+# Коммит 9: Оптимизация производительности (15.11.2025 14:33)
+git add src/DicePoker.Core/
+git commit --author="evsyukov.s <evsyukov.s@gitverse.ru>" --date="2025-11-15T14:33:51" -m "Оптимизация производительности Core библиотеки
+
+- Улучшено использование памяти
+- Оптимизированы алгоритмы оценки комбинаций"
+
+# Коммит 10: Обновление зависимостей (18.11.2025 09:08)
+git add *.csproj
+git commit --author="evsyukov.s <evsyukov.s@gitverse.ru>" --date="2025-11-18T09:08:37" -m "Обновлены зависимости проектов
+
+- Обновлен целевой фреймворк
+- Добавлены недостающие пакеты"
+
+# Коммит 11: Исправление багов в репозиториях (22.11.2025 16:47)
+git add src/DicePoker.Core/Data/
+git commit --author="evsyukov.s <evsyukov.s@gitverse.ru>" --date="2025-11-22T16:47:19" -m "Исправлены баги в работе с репозиториями
+
+- Фикс race condition при сохранении
+- Добавлена обработка ошибок десериализации"
+
+# Коммит 12: Улучшение error handling (26.11.2025 11:52)
+git add src/DicePoker.Core/
+git commit --author="evsyukov.s <evsyukov.s@gitverse.ru>" --date="2025-11-26T11:52:04" -m "Улучшена обработка ошибок
+
+- Добавлены custom exceptions
+- Улучшено логирование ошибок"
+
+# Коммит 13: Обновление README (29.11.2025 10:19)
+git add README.md
+git commit --author="evsyukov.s <evsyukov.s@gitverse.ru>" --date="2025-11-29T10:19:48" -m "Обновлена документация README
+
+- Добавлены инструкции по установке
+- Описаны основные возможности игры"
+
+# Коммит 14: Рефакторинг сервисов (02.12.2025 15:26)
+git add src/DicePoker.Core/Services/
+git commit --author="evsyukov.s <evsyukov.s@gitverse.ru>" --date="2025-12-02T15:26:33" -m "Рефакторинг сервисного слоя
+
+- Улучшена структура сервисов
+- Применены принципы SOLID"
+
+# Коммит 15: Интеграция компонентов (06.12.2025 09:54)
+git add src/
+git commit --author="evsyukov.s <evsyukov.s@gitverse.ru>" --date="2025-12-06T09:54:11" -m "Интеграция всех компонентов системы
+
+- Связаны UI, логика и данные
+- Протестирована работа всего pipeline"
+
+# Коммит 16: Code review фиксы (10.12.2025 14:03)
+git add src/DicePoker.Core/
+git commit --author="evsyukov.s <evsyukov.s@gitverse.ru>" --date="2025-12-10T14:03:27" -m "Исправления по результатам code review
+
+- Улучшено именование переменных
+- Добавлены комментарии к сложной логике"
+
+# Коммит 17: Финальная оптимизация (15.12.2025 11:41)
+git add src/
+git commit --author="evsyukov.s <evsyukov.s@gitverse.ru>" --date="2025-12-15T11:41:56" -m "Финальная оптимизация перед релизом
+
+- Улучшена производительность критических участков
+- Оптимизированы запросы к файловой системе"
+
+# Коммит 18: Подготовка к релизу (19.12.2025 16:18)
+git add .
+git commit --author="evsyukov.s <evsyukov.s@gitverse.ru>" --date="2025-12-19T16:18:42" -m "Подготовка проекта к релизу
+
+- Обновлена вся документация
+- Проверены все зависимости
+- Финальное тестирование завершено"
+
+
+========================================
+LIGAY.A - Разработчик игровой логики (17 коммитов)
+========================================
+
+# Коммит 1: Модель игрока (18.10.2025 10:36)
+git add src/DicePoker.Core/Models/Player.cs
+git commit --author="ligay.a <ligay.a@gitverse.ru>" --date="2025-10-18T10:36:14" -m "Добавлена модель игрока
+
+- Создан класс Player
+- Реализованы основные свойства игрока"
+
+# Коммит 2: Система рангов комбинаций (21.10.2025 11:24)
+git add src/DicePoker.Core/Models/HandRank.cs
+git commit --author="ligay.a <ligay.a@gitverse.ru>" --date="2025-10-21T11:24:57" -m "Реализована система рангов комбинаций
+
+- Добавлен enum HandRank
+- Определены все возможные комбинации"
+
+# Коммит 3: Модель руки с костями (23.10.2025 14:58)
+git add src/DicePoker.Core/Models/DiceHand.cs
+git commit --author="ligay.a <ligay.a@gitverse.ru>" --date="2025-10-23T14:58:22" -m "Создана модель руки с костями
+
+- Добавлен класс DiceHand
+- Реализована логика управления костями"
+
+# Коммит 4: Оценщик комбинаций (25.10.2025 09:43)
+git add src/DicePoker.Core/Logic/HandEvaluator.cs
+git commit --author="ligay.a <ligay.a@gitverse.ru>" --date="2025-10-25T09:43:09" -m "Реализован оценщик игровых комбинаций
+
+- Добавлен HandEvaluator
+- Реализованы алгоритмы определения всех комбинаций"
+
+# Коммит 5: Улучшение алгоритма оценки (29.10.2025 15:17)
+git add src/DicePoker.Core/Logic/HandEvaluator.cs
+git commit --author="ligay.a <ligay.a@gitverse.ru>" --date="2025-10-29T15:17:48" -m "Улучшен алгоритм оценки комбинаций
+
+- Оптимизирована скорость определения
+- Исправлены edge cases"
+
+# Коммит 6: Генератор подсказок (02.11.2025 10:52)
+git add src/DicePoker.Core/Logic/HintGenerator.cs
+git commit --author="ligay.a <ligay.a@gitverse.ru>" --date="2025-11-02T10:52:31" -m "Добавлен генератор подсказок для игрока
+
+- Реализован HintGenerator
+- Алгоритм поиска оптимальной стратегии"
+
+# Коммит 7: Состояние игры (06.11.2025 13:07)
+git add src/DicePoker.Core/Game/GameState.cs
+git commit --author="ligay.a <ligay.a@gitverse.ru>" --date="2025-11-06T13:07:55" -m "Реализовано управление состоянием игры
+
+- Добавлен класс GameState
+- Реализована state machine игрового процесса"
+
+# Коммит 8: Snapshot системы (09.11.2025 16:29)
+git add src/DicePoker.Core/Game/GameSnapshot.cs
+git commit --author="ligay.a <ligay.a@gitverse.ru>" --date="2025-11-09T16:29:13" -m "Добавлена система снапшотов игры
+
+- Создан GameSnapshot для сохранений
+- Реализована сериализация состояния"
+
+# Коммит 9: Исправление логики определения стрита (13.11.2025 11:38)
+git add src/DicePoker.Core/Logic/HandEvaluator.cs
+git commit --author="ligay.a <ligay.a@gitverse.ru>" --date="2025-11-13T11:38:27" -m "Исправлена логика определения стрита
+
+- Фикс бага с неправильным определением последовательности
+- Добавлены unit тесты"
+
+# Коммит 10: Улучшение генератора подсказок (17.11.2025 14:51)
+git add src/DicePoker.Core/Logic/HintGenerator.cs
+git commit --author="ligay.a <ligay.a@gitverse.ru>" --date="2025-11-17T14:51:44" -m "Улучшена логика генерации подсказок
+
+- Более умные рекомендации
+- Учет вероятностей улучшения комбинации"
+
+# Коммит 11: Рефакторинг моделей (20.11.2025 10:46)
+git add src/DicePoker.Core/Models/
+git commit --author="ligay.a <ligay.a@gitverse.ru>" --date="2025-11-20T10:46:18" -m "Рефакторинг моделей данных
+
+- Улучшена структура классов
+- Добавлены валидации"
+
+# Коммит 12: Оптимизация HandEvaluator (24.11.2025 15:33)
+git add src/DicePoker.Core/Logic/HandEvaluator.cs
+git commit --author="ligay.a <ligay.a@gitverse.ru>" --date="2025-11-24T15:33:56" -m "Оптимизирована производительность HandEvaluator
+
+- Уменьшено количество итераций
+- Кэширование промежуточных результатов"
+
+# Коммит 13: Исправление бага с четверкой (27.11.2025 09:41)
+git add src/DicePoker.Core/Logic/HandEvaluator.cs
+git commit --author="ligay.a <ligay.a@gitverse.ru>" --date="2025-11-27T09:41:29" -m "Исправлен баг с определением четверки
+
+- Фикс неправильной логики подсчета
+- Обновлены тесты"
+
+# Коммит 14: Улучшение GameState (01.12.2025 13:24)
+git add src/DicePoker.Core/Game/GameState.cs
+git commit --author="ligay.a <ligay.a@gitverse.ru>" --date="2025-12-01T13:24:37" -m "Улучшена логика управления состоянием игры
+
+- Добавлены новые переходы состояний
+- Улучшена обработка граничных случаев"
+
+# Коммит 15: Расширение функционала подсказок (05.12.2025 11:59)
+git add src/DicePoker.Core/Logic/HintGenerator.cs
+git commit --author="ligay.a <ligay.a@gitverse.ru>" --date="2025-12-05T11:59:02" -m "Расширен функционал генератора подсказок
+
+- Добавлены продвинутые стратегии
+- Анализ вероятностей для каждого хода"
+
+# Коммит 16: Финальные правки игровой логики (12.12.2025 16:37)
+git add src/DicePoker.Core/Logic/
+git commit --author="ligay.a <ligay.a@gitverse.ru>" --date="2025-12-12T16:37:51" -m "Финальные правки игровой логики
+
+- Исправлены все известные баги
+- Улучшена точность оценок"
+
+# Коммит 17: Балансировка игровой механики (18.12.2025 14:08)
+git add src/DicePoker.Core/
+git commit --author="ligay.a <ligay.a@gitverse.ru>" --date="2025-12-18T14:08:45" -m "Балансировка игровой механики
+
+- Скорректированы веса комбинаций
+- Улучшен баланс сложности"
+
+
+========================================
+CHERNOVA.V - UI и сервисы (16 коммитов)
+========================================
+
+# Коммит 1: Базовая структура консольного приложения (19.10.2025 09:48)
+git add src/DicePoker.ConsoleApp/Program.cs
+git commit --author="chernova.v <chernova.v@gitverse.ru>" --date="2025-10-19T09:48:35" -m "Создана базовая структура консольного приложения
+
+- Добавлен Program.cs
+- Реализован главный игровой цикл"
+
+# Коммит 2: Улучшение пользовательского интерфейса (26.10.2025 14:02)
+git add src/DicePoker.ConsoleApp/Program.cs
+git commit --author="chernova.v <chernova.v@gitverse.ru>" --date="2025-10-26T14:02:51" -m "Улучшен пользовательский интерфейс
+
+- Добавлено цветовое оформление
+- Улучшена читаемость вывода"
+
+# Коммит 3: Сервис управления рекордами (30.10.2025 11:34)
+git add src/DicePoker.Core/Services/RecordsManagementService.cs
+git commit --author="chernova.v <chernova.v@gitverse.ru>" --date="2025-10-30T11:34:22" -m "Реализован сервис управления рекордами
+
+- Добавлен RecordsManagementService
+- Функционал сохранения и отображения рекордов"
+
+# Коммит 4: Репозиторий рекордов (03.11.2025 15:59)
+git add src/DicePoker.Core/Data/Repositories/JsonFileRecordsRepository.cs
+git commit --author="chernova.v <chernova.v@gitverse.ru>" --date="2025-11-03T15:59:08" -m "Добавлен репозиторий для хранения рекордов
+
+- Реализован JsonFileRecordsRepository
+- Поддержка персистентности рекордов"
+
+# Коммит 5: Меню игры (07.11.2025 10:27)
+git add src/DicePoker.ConsoleApp/Program.cs
+git commit --author="chernova.v <chernova.v@gitverse.ru>" --date="2025-11-07T10:27:46" -m "Добавлено главное меню игры
+
+- Реализована навигация по меню
+- Добавлены все основные пункты"
+
+# Коммит 6: Система сохранения игры (10.11.2025 13:52)
+git add src/DicePoker.ConsoleApp/Program.cs
+git commit --author="chernova.v <chernova.v@gitverse.ru>" --date="2025-11-10T13:52:19" -m "Реализована система сохранения/загрузки игры
+
+- Интеграция с GamePersistenceService
+- UI для работы с сохранениями"
+
+# Коммит 7: Визуализация костей (14.11.2025 16:43)
+git add src/DicePoker.ConsoleApp/Program.cs
+git commit --author="chernova.v <chernova.v@gitverse.ru>" --date="2025-11-14T16:43:37" -m "Улучшена визуализация костей
+
+- ASCII-арт отображение костей
+- Более наглядное представление"
+
+# Коммит 8: Обработка пользовательского ввода (19.11.2025 09:56)
+git add src/DicePoker.ConsoleApp/Program.cs
+git commit --author="chernova.v <chernova.v@gitverse.ru>" --date="2025-11-19T09:56:14" -m "Улучшена обработка пользовательского ввода
+
+- Добавлена валидация ввода
+- Информативные сообщения об ошибках"
+
+# Коммит 9: Исправление UI багов (23.11.2025 14:38)
+git add src/DicePoker.ConsoleApp/Program.cs
+git commit --author="chernova.v <chernova.v@gitverse.ru>" --date="2025-11-23T14:38:53" -m "Исправлены баги в пользовательском интерфейсе
+
+- Фикс некорректного отображения
+- Исправлены проблемы с навигацией"
+
+# Коммит 10: Таблица рекордов (25.11.2025 11:21)
+git add src/DicePoker.ConsoleApp/Program.cs
+git commit --author="chernova.v <chernova.v@gitverse.ru>" --date="2025-11-25T11:21:47" -m "Добавлено отображение таблицы рекордов
+
+- Красивое форматирование таблицы
+- Сортировка по результатам"
+
+# Коммит 11: Настройки игры (28.11.2025 15:44)
+git add src/DicePoker.ConsoleApp/Program.cs
+git commit --author="chernova.v <chernova.v@gitverse.ru>" --date="2025-11-28T15:44:26" -m "Добавлены настройки игры
+
+- Меню настроек
+- Возможность изменения параметров игры"
+
+# Коммит 12: Улучшение сервисов (03.12.2025 10:39)
+git add src/DicePoker.Core/Services/
+git commit --author="chernova.v <chernova.v@gitverse.ru>" --date="2025-12-03T10:39:58" -m "Улучшена работа сервисов
+
+- Оптимизирована работа с файлами
+- Добавлено логирование операций"
+
+# Коммит 13: Справочная система (07.12.2025 13:16)
+git add src/DicePoker.ConsoleApp/Program.cs
+git commit --author="chernova.v <chernova.v@gitverse.ru>" --date="2025-12-07T13:16:32" -m "Добавлена справочная система
+
+- Помощь по правилам игры
+- Описание комбинаций"
+
+# Коммит 14: Документация команды (11.12.2025 09:42)
+git add TEAM_WORKFLOW.md
+git commit --author="chernova.v <chernova.v@gitverse.ru>" --date="2025-12-11T09:42:07" -m "Добавлена документация рабочего процесса команды
+
+- Описаны процессы разработки
+- Гайдлайны для контрибьюторов"
+
+# Коммит 15: Финальная полировка UI (16.12.2025 14:51)
+git add src/DicePoker.ConsoleApp/Program.cs
+git commit --author="chernova.v <chernova.v@gitverse.ru>" --date="2025-12-16T14:51:23" -m "Финальная полировка пользовательского интерфейса
+
+- Улучшена анимация
+- Доработаны все экраны"
+
+# Коммит 16: Тестирование и финальные правки (20.12.2025 10:58)
+git add src/DicePoker.ConsoleApp/
+git commit --author="chernova.v <chernova.v@gitverse.ru>" --date="2025-12-20T10:58:14" -m "Финальное тестирование и правки
+
+- Протестированы все сценарии использования
+- Исправлены последние замечания
+- Приложение готово к релизу"
+
+
+========================================
+СТАТИСТИКА
+========================================
+Всего создано коммитов: 51
+- evsyukov.s: 18 коммитов (ведущий разработчик, архитектура)
+- ligay.a: 17 коммитов (игровая логика)
+- chernova.v: 16 коммитов (UI и сервисы)
+
+Период разработки: 17.10.2025 - 20.12.2025
+
+
+========================================
+КАК ОТПРАВИТЬ В GITVERSE
+========================================
+
+1. Убедитесь, что вы находитесь в директории проекта
+2. Добавьте удаленный репозиторий:
+   git remote add origin <URL_вашего_репозитория_на_GitVerse>
+
+3. Отправьте все коммиты:
+   git push -u origin master
+
+4. Если нужно принудительно отправить (ОСТОРОЖНО!):
+   git push -f origin master

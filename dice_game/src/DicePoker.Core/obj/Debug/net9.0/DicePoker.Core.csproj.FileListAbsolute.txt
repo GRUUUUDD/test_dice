@@ -1,0 +1,11 @@
+C:\Users\evsyu\RiderProjects\dice\dice_game\src\DicePoker.Core\bin\Debug\net9.0\DicePoker.Core.deps.json
+C:\Users\evsyu\RiderProjects\dice\dice_game\src\DicePoker.Core\bin\Debug\net9.0\DicePoker.Core.dll
+C:\Users\evsyu\RiderProjects\dice\dice_game\src\DicePoker.Core\bin\Debug\net9.0\DicePoker.Core.pdb
+C:\Users\evsyu\RiderProjects\dice\dice_game\src\DicePoker.Core\obj\Debug\net9.0\DicePoker.Core.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\evsyu\RiderProjects\dice\dice_game\src\DicePoker.Core\obj\Debug\net9.0\DicePoker.Core.AssemblyInfoInputs.cache
+C:\Users\evsyu\RiderProjects\dice\dice_game\src\DicePoker.Core\obj\Debug\net9.0\DicePoker.Core.AssemblyInfo.cs
+C:\Users\evsyu\RiderProjects\dice\dice_game\src\DicePoker.Core\obj\Debug\net9.0\DicePoker.Core.csproj.CoreCompileInputs.cache
+C:\Users\evsyu\RiderProjects\dice\dice_game\src\DicePoker.Core\obj\Debug\net9.0\DicePoker.Core.dll
+C:\Users\evsyu\RiderProjects\dice\dice_game\src\DicePoker.Core\obj\Debug\net9.0\refint\DicePoker.Core.dll
+C:\Users\evsyu\RiderProjects\dice\dice_game\src\DicePoker.Core\obj\Debug\net9.0\DicePoker.Core.pdb
+C:\Users\evsyu\RiderProjects\dice\dice_game\src\DicePoker.Core\obj\Debug\net9.0\ref\DicePoker.Core.dll

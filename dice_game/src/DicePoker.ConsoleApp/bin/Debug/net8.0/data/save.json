@@ -1,0 +1,22 @@
+{
+  "Player1Name": "\u041A\u0430\u0442\u044F",
+  "Player1Score": 8010000,
+  "Player2Name": "\u041C\u0438\u0448\u0430",
+  "Player2Score": 0,
+  "CurrentPlayerIndex": 1,
+  "Dice": [
+    5,
+    3,
+    6,
+    3,
+    6
+  ],
+  "RerollsLeft": 1,
+  "TurnNumber": 2,
+  "SecondsPerMove": 0,
+  "History": [
+    "16:39:02 \u041A\u0430\u0442\u044F finished with FiveOfAKind (1,1,1,1,1) =\u003E \u002B8010000",
+    "16:39:09 Turn 2: \u041C\u0438\u0448\u0430 rolled [5,3,4,3,6]",
+    "16:39:21 \u041C\u0438\u0448\u0430 rerolled indices [2] -\u003E [5,3,6,3,6]"
+  ]
+}
